@@ -789,6 +789,8 @@ double Caplet::calCollocationDielectricEntry(int panel_i, int panel_j) {
     double source_y = panels[panel_j][Y][CENTER];
     double source_z = panels[panel_j][Z][CENTER];
 
+    
+
     // Off-diagonal (i != j): 1-point far-field approximation
     // Pij^diel = A_j * ((r_i - c_j) . n_hat_i) / (4 * pi * eps0 * d_ij^3)
     double dx = panels[panel_i][X][CENTER] - panels[panel_j][X][CENTER];
